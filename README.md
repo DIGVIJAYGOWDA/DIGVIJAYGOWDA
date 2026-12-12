@@ -1,18 +1,222 @@
-**# 💫 About Me:
-# **Hi, I'm Digvijay<br><br>I'm a **Computer Science Engineering student** with an interest in **software engineering, full-stack development, artificial intelligence, and problem solving**.<br><br>I enjoy designing and building practical software applications, with a focus on writing clean, maintainable code and understanding the systems behind the technologies I use.<br><br>### Areas of Interest<br><br>* Full-Stack Web Development<br>* Artificial Intelligence & Generative AI<br>* Data Structures & Algorithms<br>* Backend Development & APIs<br>* Database Design<br>* System Design<br><br>### Technologies<br><br>**Languages:** Python, JavaScript, TypeScript, C/C++<br>**Frontend:** React, Next.js, Tailwind CSS<br>**Backend:** Node.js, Express.js<br>**Databases:** PostgreSQL, MongoDB, Supabase<br>**Tools:** Git, GitHub, Docker, Vite<br>**Deployment:** Vercel, Render<br><br>Currently, I'm focused on strengthening my software engineering fundamentals, building production-oriented projects, and continuously improving my problem-solving skills.**<br**
 
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/r_digvijay_gowda) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/r-digvijay-gowda-320412319) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rdigvijaygowda05@gmail.com) 
+# Hey, I'm Digvijay Gowda 👋
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=DIGVIJAYGOWDA&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=DIGVIJAYGOWDA&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=DIGVIJAYGOWDA&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Software Engineer | Full-Stack Developer | AI/GenAI Enthusiast
+
+Building practical software solutions, exploring intelligent systems, 
+and turning ideas into working applications.
+
+<br/>
+
+<a href="https://github.com/DIGVIJAYGOWDA">
+  <img src="https://komarev.com/ghpvc/?username=DIGVIJAYGOWDA&style=flat-square&color=blueviolet" alt="Profile Views"/>
+</a>
+
+<a href="https://www.linkedin.com/in/r-digvijay-gowda-320412319">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
+</a>
+
+<a href="mailto:rdigvijaygowda05@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=DIGVIJAYGOWDA&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+I'm a **Computer Science Engineering student (2027)** passionate about building scalable applications and exploring emerging technologies.
+
+I enjoy working across the software development lifecycle — from designing application architectures and developing backend systems to integrating AI capabilities and deploying applications.
+
+- 💻 Interested in Software Engineering and Full-Stack Development.
+- 🤖 Exploring Generative AI, Agentic AI and RAG architectures.
+- 🧠 Strengthening Data Structures, Algorithms and problem-solving skills.
+- ⚙️ Interested in backend engineering, API development and database design.
+- 🚀 Building practical projects that solve real-world problems.
+- 🏆 Hackathon winner and technology enthusiast.
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🤖 Enterprise IT Support Agentic RAG Copilot
+
+An intelligent IT support assistant powered by Agentic RAG.
+
+- LangGraph-based agent orchestration.
+- Pinecone vector database.
+- HuggingFace embeddings.
+- Groq LLM integration.
+- Tavily web-search fallback.
+- FastAPI backend.
+
+**Tech:** Python · LangGraph · FastAPI · Pinecone · Groq
+
+<a href="https://enterprise-it-support-agentic-rag-ofpl.onrender.com/">
+  <b>Live Application ↗</b>
+</a>
+
+</td>
+<td width="50%">
+
+### ⚡ DSA Sync
+
+Universal multi-platform GitHub synchronization engine.
+
+- Chrome Extension using Manifest V3.
+- Supports six coding platforms.
+- Modular Platform Adapter architecture.
+- GitHub REST API integration.
+- Automated commits and README generation.
+- Hash-based duplicate detection.
+
+**Tech:** JavaScript · Chrome APIs · GitHub REST API · Node.js
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🔬 LabLink
+
+AI-powered campus laboratory resource-sharing platform.
+
+- AI-powered equipment recommendations.
+- Natural-language project requirement analysis.
+- Laboratory equipment booking.
+- Resource allocation and faculty approval workflows.
+
+**Tech:** React · TypeScript · Node.js · Gemini API · Firebase
+
+<a href="https://lab-link-omega.vercel.app/app">
+  <b>Live Application ↗</b>
+</a>
+
+</td>
+<td width="50%">
+
+### 💰 FinPulse
+
+Full-stack personal finance management application.
+
+- Financial transaction management.
+- Income and expense tracking.
+- Financial analytics.
+- MERN stack application development.
+
+**Tech:** MongoDB · Express.js · React.js · Node.js
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts" />
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite" />
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+</p>
+
+### Databases & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase,firebase" />
+</p>
+
+### AI / Generative AI
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</p>
+
+### Developer Tools & Deployment
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **1st Place — Pravritti 2026:** National-level hackathon, ₹20,000 prize.
+- 🥇 **1st Place — NMIT HACKS 2026:** Open Innovation category, ₹10,000 prize.
+- 🥉 **3rd Place — NextGen Convergence Ideathon:** CMRIT.
+- 🏅 **7th Place — PromptWars:** Ranked among 336 participants in a Google for Developers Build with AI hackathon.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DIGVIJAYGOWDA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=DIGVIJAYGOWDA&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DIGVIJAYGOWDA&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on interesting projects, and exploring opportunities in software engineering and AI.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/r-digvijay-gowda-320412319">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:rdigvijaygowda05@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/DIGVIJAYGOWDA">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💡 "Building today what I want to see tomorrow."
+
+</div>
+```
